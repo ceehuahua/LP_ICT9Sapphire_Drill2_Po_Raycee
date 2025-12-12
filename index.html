@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">OB Montessori</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Admissions</a></li>
+        <li><a href="#">Programs</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="hamburger">
+        &#9776;
+    </div>
+</nav>
+
+<header class="hero">
+    <img src="https://via.placeholder.com/1400x500" alt="OBMC School Image">
+</header>
+
+<section class="content">
+    <h1>Home Page</h1>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vehicula,
+        ligula eget aliquet ullamcorper, lorem arcu porta eros, vitae egestas
+        lacus lorem nec libero. Phasellus non dolor vel est gravida pulvinar.
+    </p>
+</section>
+
+<script>
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+    });
+</script>
+
+</body>
+</html>
+
+
